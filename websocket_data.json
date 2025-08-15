@@ -1,0 +1,211 @@
+[
+    {
+        "received_at": "2025-08-12T12:24:19.709505",
+        "data": {
+            "type": "identification",
+            "activity_id": "52717751-ca35-4034-9a91-2b8b2fe35ef3",
+            "camera": {
+                "id": "e41f6208-180b-4341-87f3-d39d8374b8c6",
+                "type": "IP",
+                "title": "Hikv",
+                "stream": "Hikv",
+                "real_name": null,
+                "agent_id": "f30034d1-324e-448f-8e2e-2fdec4a5a17d"
+            },
+            "candidates": [
+                {
+                    "profile": {
+                        "id": "ff6e7c04-e11a-4b99-a3ed-2fdc6a653cdc",
+                        "age": 21,
+                        "name": "berat",
+                        "gender": "MALE",
+                        "birthday": "2003-10-11",
+                        "avatar_id": "7cf0650d-ebf2-418f-a6aa-43ece3e68b77",
+                        "main_sample_id": "7cf0650d-ebf2-418f-a6aa-43ece3e68b77",
+                        "sample_link": "http://platform.local/get-image/7cf0650d-ebf2-418f-a6aa-43ece3e68b77"
+                    },
+                    "profile_groups": [
+                        {
+                            "id": "86a9fa8c-60cd-4068-b466-32c710aca7ff",
+                            "color": "white"
+                        }
+                    ],
+                    "confidence": 0.9042362570762634
+                }
+            ],
+            "event": {
+                "id": "3e8ef08e-4c8f-417e-a645-4773510a1de8",
+                "detection_date": "2025-08-12 12:24:17.423000+00:00",
+                "image": "852e28c8-73a3-4062-a288-79a282921770",
+                "image_link": "http://platform.local/event-service/get-image/852e28c8-73a3-4062-a288-79a282921770"
+            }
+        }
+    },
+    {
+        "received_at": "2025-08-14T13:41:22.612507",
+        "data": {
+            "type": "identification",
+            "activity_id": "0c267664-ed62-4d1f-8352-bdb7bccb32d9",
+            "camera": {
+                "id": "e41f6208-180b-4341-87f3-d39d8374b8c6",
+                "type": "IP",
+                "title": "Hikv",
+                "stream": "Hikv",
+                "real_name": null,
+                "agent_id": "f30034d1-324e-448f-8e2e-2fdec4a5a17d"
+            },
+            "candidates": [
+                {
+                    "profile": {
+                        "id": "ff6e7c04-e11a-4b99-a3ed-2fdc6a653cdc",
+                        "age": 21,
+                        "name": "berat",
+                        "gender": "MALE",
+                        "birthday": "2003-10-11",
+                        "avatar_id": "7cf0650d-ebf2-418f-a6aa-43ece3e68b77",
+                        "main_sample_id": "7cf0650d-ebf2-418f-a6aa-43ece3e68b77",
+                        "sample_link": "http://platform.local/get-image/7cf0650d-ebf2-418f-a6aa-43ece3e68b77"
+                    },
+                    "profile_groups": [
+                        {
+                            "id": "86a9fa8c-60cd-4068-b466-32c710aca7ff",
+                            "color": "white"
+                        }
+                    ],
+                    "confidence": 0.8948436379432678
+                }
+            ],
+            "event": {
+                "id": "d8a18356-a5ef-41ff-b578-678373488505",
+                "detection_date": "2025-08-14 10:41:20.385000+00:00",
+                "image": "afefb0db-ddae-4c77-865c-ec2d62574e26",
+                "image_link": "http://platform.local/event-service/get-image/afefb0db-ddae-4c77-865c-ec2d62574e26"
+            }
+        }
+    },
+    {
+        "received_at": "2025-08-14T13:41:27.614897",
+        "data": {
+            "type": "identification",
+            "activity_id": "266a18d7-a251-4185-bf28-885bf31c1890",
+            "camera": {
+                "id": "e41f6208-180b-4341-87f3-d39d8374b8c6",
+                "type": "IP",
+                "title": "Hikv",
+                "stream": "Hikv",
+                "real_name": null,
+                "agent_id": "f30034d1-324e-448f-8e2e-2fdec4a5a17d"
+            },
+            "candidates": [
+                {
+                    "profile": {
+                        "id": "ff6e7c04-e11a-4b99-a3ed-2fdc6a653cdc",
+                        "age": 21,
+                        "name": "berat",
+                        "gender": "MALE",
+                        "birthday": "2003-10-11",
+                        "avatar_id": "7cf0650d-ebf2-418f-a6aa-43ece3e68b77",
+                        "main_sample_id": "7cf0650d-ebf2-418f-a6aa-43ece3e68b77",
+                        "sample_link": "http://platform.local/get-image/7cf0650d-ebf2-418f-a6aa-43ece3e68b77"
+                    },
+                    "profile_groups": [
+                        {
+                            "id": "86a9fa8c-60cd-4068-b466-32c710aca7ff",
+                            "color": "white"
+                        }
+                    ],
+                    "confidence": 0.9317876100540161
+                }
+            ],
+            "event": {
+                "id": "c61ab5b8-65dd-4fdd-96c9-6c849974c2d2",
+                "detection_date": "2025-08-14 10:41:26.164000+00:00",
+                "image": "ac4e9be0-1fbc-4ab6-9beb-101f39ecfb26",
+                "image_link": "http://platform.local/event-service/get-image/ac4e9be0-1fbc-4ab6-9beb-101f39ecfb26"
+            }
+        }
+    },
+    {
+        "received_at": "2025-08-14T14:03:06.171449",
+        "data": {
+            "type": "identification",
+            "activity_id": "4fa2119d-b2eb-423a-89c7-854272eabecd",
+            "camera": {
+                "id": "e41f6208-180b-4341-87f3-d39d8374b8c6",
+                "type": "IP",
+                "title": "Hikv",
+                "stream": "Hikv",
+                "real_name": null,
+                "agent_id": "f30034d1-324e-448f-8e2e-2fdec4a5a17d"
+            },
+            "candidates": [
+                {
+                    "profile": {
+                        "id": "ff6e7c04-e11a-4b99-a3ed-2fdc6a653cdc",
+                        "age": 21,
+                        "name": "berat",
+                        "gender": "MALE",
+                        "birthday": "2003-10-11",
+                        "avatar_id": "7cf0650d-ebf2-418f-a6aa-43ece3e68b77",
+                        "main_sample_id": "7cf0650d-ebf2-418f-a6aa-43ece3e68b77",
+                        "sample_link": "http://platform.local/get-image/7cf0650d-ebf2-418f-a6aa-43ece3e68b77"
+                    },
+                    "profile_groups": [
+                        {
+                            "id": "86a9fa8c-60cd-4068-b466-32c710aca7ff",
+                            "color": "white"
+                        }
+                    ],
+                    "confidence": 0.9071798920631409
+                }
+            ],
+            "event": {
+                "id": "8a933875-1746-406e-86cb-a29d372370ce",
+                "detection_date": "2025-08-14 11:03:03.241000+00:00",
+                "image": "0f5cc9f2-61a4-4a1d-b987-ab3a6d6b884a",
+                "image_link": "http://platform.local/event-service/get-image/0f5cc9f2-61a4-4a1d-b987-ab3a6d6b884a"
+            }
+        }
+    },
+    {
+        "received_at": "2025-08-14T14:17:39.536080",
+        "data": {
+            "type": "identification",
+            "activity_id": "dc85e06f-1351-4204-8db2-91c8ebbdb913",
+            "camera": {
+                "id": "e41f6208-180b-4341-87f3-d39d8374b8c6",
+                "type": "IP",
+                "title": "Hikv",
+                "stream": "Hikv",
+                "real_name": null,
+                "agent_id": "f30034d1-324e-448f-8e2e-2fdec4a5a17d"
+            },
+            "candidates": [
+                {
+                    "profile": {
+                        "id": "cf24003b-ba17-448d-b401-2bff229db8d8",
+                        "age": 33,
+                        "name": "Furkan KOÇ",
+                        "gender": "MALE",
+                        "avatar_id": "823fd345-e6c8-4f40-9b14-f6fa6dac1e4d",
+                        "main_sample_id": "823fd345-e6c8-4f40-9b14-f6fa6dac1e4d",
+                        "sample_link": "http://platform.local/get-image/823fd345-e6c8-4f40-9b14-f6fa6dac1e4d"
+                    },
+                    "profile_groups": [
+                        {
+                            "id": "9dcd5c2a-a7eb-4305-b7ed-c8d2178de956",
+                            "color": "black"
+                        }
+                    ],
+                    "confidence": 0.9686425924301147
+                }
+            ],
+            "event": {
+                "id": "d2635171-e5ec-4576-90d0-df9c6fa30380",
+                "detection_date": "2025-08-14 11:17:38.272000+00:00",
+                "image": "b759eca5-14e6-462d-8db3-76f857d67931",
+                "image_link": "http://platform.local/event-service/get-image/b759eca5-14e6-462d-8db3-76f857d67931"
+            }
+        }
+    }
+]

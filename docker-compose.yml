@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  omni-platform:
+    image: dockerpapil/omni-platform:latest
+    ports:
+      - "0.0.0.0:5000:5000"  # Tüm IP'lerden erişim
+    volumes:
+      - /opt/ddıp-entegrasyon:/opt/ddıp-entegrasyon  # Host'ta /opt/ddıp-entegrasyon klasörü
+    environment:
+      - FLASK_ENV=development
+      - FLASK_DEBUG=1
+    restart: unless-stopped
+    container_name: omni-platform-app

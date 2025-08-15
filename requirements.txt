@@ -1,0 +1,46 @@
+# OMNI Platform Harita Tabanlı Takip Sistemi
+# ===========================================
+
+# Temel bağımlılıklar
+requests>=2.28.0
+websockets>=10.0
+asyncio>=3.4.3
+
+# Görsel işleme ve harita
+opencv-python>=4.6.0
+matplotlib>=3.5.0
+numpy>=1.21.0
+Pillow>=9.0.0
+
+# Web framework (webhook server için)
+Flask>=2.2.0
+flask-cors>=3.0.10
+
+# Veri işleme
+pandas>=1.4.0
+scipy>=1.8.0
+
+# Grafik ve görselleştirme
+plotly>=5.0.0
+seaborn>=0.11.0
+
+# Kamera kalibrasyonu için
+scikit-image>=0.19.0
+
+# JSON işleme
+jsonschema>=4.0.0
+
+# Logging
+colorlog>=6.6.0
+
+# Async işlemler
+aiohttp>=3.8.0
+aiofiles>=0.8.0
+
+# Konfigürasyon yönetimi
+pyyaml>=6.0
+configparser>=5.2.0
+
+# Test için
+pytest>=7.0.0
+pytest-asyncio>=0.20.0 
